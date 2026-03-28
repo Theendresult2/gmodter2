@@ -1,0 +1,2642 @@
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_day01_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_day01_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (10670 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 39 texinfos to 28
+Reduced 11 texdatas to 11 (250 bytes to 250)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 102 portalclusters
+ 248 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 8774
+Average clusters visible: 86
+Building PAS...
+Average clusters audible: 101
+visdatasize:3491  compressed from 3264
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2071273, max 430
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0027 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 28/65535         336/786420   ( 0.0%) 
+brushsides             180/655350       1440/5242800  ( 0.0%) 
+planes                 188/65536        3760/1310720  ( 0.3%) 
+vertexes               681/65536        8172/786432   ( 1.0%) 
+nodes                  257/65536        8224/2097152  ( 0.4%) 
+texinfos                28/16384        2016/1179648  ( 0.2%) 
+texdata                 11/8192          352/262144   ( 0.1%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  503/65536       28168/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               86/65536        4816/3670016  ( 0.1%) 
+leaves                 259/65536        8288/2097152  ( 0.4%) 
+leaffaces              550/65536        1100/131072   ( 0.8%) 
+leafbrushes            193/65536         386/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2548/512000      10192/2048000  ( 0.5%) 
+edges                 1349/256000       5396/1024000  ( 0.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips              6/32768          60/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices            87/65536         174/131072   ( 0.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      510604/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        3491/16777216 ( 0.0%) 
+entdata               [variable]         987/4194304  ( 0.0%) 
+LDR ambient table      259/65536        1036/262144   ( 0.4%) 
+HDR ambient table      259/65536        1036/262144   ( 0.4%) 
+LDR leaf ambient       767/65536       21476/1835008  ( 1.2%) 
+HDR leaf ambient       259/65536        7252/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]       24868/0        ( 0.0%) 
+physics               [variable]       10670/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1194
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_day01_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_day01_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (10670 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 39 texinfos to 28
+Reduced 11 texdatas to 11 (250 bytes to 250)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 102 portalclusters
+ 248 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 8774
+Average clusters visible: 86
+Building PAS...
+Average clusters audible: 101
+visdatasize:3491  compressed from 3264
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2071273, max 430
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0028 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 28/65535         336/786420   ( 0.0%) 
+brushsides             180/655350       1440/5242800  ( 0.0%) 
+planes                 188/65536        3760/1310720  ( 0.3%) 
+vertexes               681/65536        8172/786432   ( 1.0%) 
+nodes                  257/65536        8224/2097152  ( 0.4%) 
+texinfos                28/16384        2016/1179648  ( 0.2%) 
+texdata                 11/8192          352/262144   ( 0.1%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  503/65536       28168/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               86/65536        4816/3670016  ( 0.1%) 
+leaves                 259/65536        8288/2097152  ( 0.4%) 
+leaffaces              550/65536        1100/131072   ( 0.8%) 
+leafbrushes            193/65536         386/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2548/512000      10192/2048000  ( 0.5%) 
+edges                 1349/256000       5396/1024000  ( 0.5%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips              6/32768          60/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices            87/65536         174/131072   ( 0.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      510604/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        3491/16777216 ( 0.0%) 
+entdata               [variable]        2177/4194304  ( 0.1%) 
+LDR ambient table      259/65536        1036/262144   ( 0.4%) 
+HDR ambient table      259/65536        1036/262144   ( 0.4%) 
+LDR leaf ambient       760/65536       21280/1835008  ( 1.2%) 
+HDR leaf ambient       259/65536        7252/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]       24868/0        ( 0.0%) 
+physics               [variable]       10670/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1194
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_day01_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_day01_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (11876 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 54 texinfos to 40
+Reduced 14 texdatas to 14 (314 bytes to 314)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 115 portalclusters
+ 304 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 10807
+Average clusters visible: 93
+Building PAS...
+Average clusters audible: 114
+visdatasize:4365  compressed from 3680
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2115863, max 436
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0028 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 31/65535         372/786420   ( 0.0%) 
+brushsides             198/655350       1584/5242800  ( 0.0%) 
+planes                 220/65536        4400/1310720  ( 0.3%) 
+vertexes               742/65536        8904/786432   ( 1.1%) 
+nodes                  277/65536        8864/2097152  ( 0.4%) 
+texinfos                40/16384        2880/1179648  ( 0.2%) 
+texdata                 14/8192          448/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  523/65536       29288/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               97/65536        5432/3670016  ( 0.1%) 
+leaves                 279/65536        8928/2097152  ( 0.4%) 
+leaffaces              582/65536        1164/131072   ( 0.9%) 
+leafbrushes            201/65536         402/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2704/512000      10816/2048000  ( 0.5%) 
+edges                 1436/256000       5744/1024000  ( 0.6%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             13/32768         130/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           213/65536         426/131072   ( 0.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      512204/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        4365/16777216 ( 0.0%) 
+entdata               [variable]        1989/4194304  ( 0.0%) 
+LDR ambient table      279/65536        1116/262144   ( 0.4%) 
+HDR ambient table      279/65536        1116/262144   ( 0.4%) 
+LDR leaf ambient       819/65536       22932/1835008  ( 1.2%) 
+HDR leaf ambient       279/65536        7812/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         424/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       24868/0        ( 0.0%) 
+physics               [variable]       11876/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1266
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_day01_01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_day01_01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (11876 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 54 texinfos to 40
+Reduced 14 texdatas to 14 (314 bytes to 314)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 111 portalclusters
+ 286 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 10079
+Average clusters visible: 90
+Building PAS...
+Average clusters audible: 110
+visdatasize:4004  compressed from 3552
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2105723, max 435
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0028 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 31/65535         372/786420   ( 0.0%) 
+brushsides             198/655350       1584/5242800  ( 0.0%) 
+planes                 220/65536        4400/1310720  ( 0.3%) 
+vertexes               728/65536        8736/786432   ( 1.1%) 
+nodes                  270/65536        8640/2097152  ( 0.4%) 
+texinfos                40/16384        2880/1179648  ( 0.2%) 
+texdata                 14/8192          448/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  521/65536       29176/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               97/65536        5432/3670016  ( 0.1%) 
+leaves                 272/65536        8704/2097152  ( 0.4%) 
+leaffaces              582/65536        1164/131072   ( 0.9%) 
+leafbrushes            197/65536         394/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2686/512000      10744/2048000  ( 0.5%) 
+edges                 1423/256000       5692/1024000  ( 0.6%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             11/32768         110/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           180/65536         360/131072   ( 0.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      512196/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        4004/16777216 ( 0.0%) 
+entdata               [variable]        1989/4194304  ( 0.0%) 
+LDR ambient table      272/65536        1088/262144   ( 0.4%) 
+HDR ambient table      272/65536        1088/262144   ( 0.4%) 
+LDR leaf ambient       804/65536       22512/1835008  ( 1.2%) 
+HDR leaf ambient       272/65536        7616/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         426/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       24868/0        ( 0.0%) 
+physics               [variable]       11876/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1252
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (11876 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 54 texinfos to 40
+Reduced 14 texdatas to 14 (314 bytes to 314)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 111 portalclusters
+ 286 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 10079
+Average clusters visible: 90
+Building PAS...
+Average clusters audible: 110
+visdatasize:4004  compressed from 3552
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2105723, max 435
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0027 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 31/65535         372/786420   ( 0.0%) 
+brushsides             198/655350       1584/5242800  ( 0.0%) 
+planes                 220/65536        4400/1310720  ( 0.3%) 
+vertexes               728/65536        8736/786432   ( 1.1%) 
+nodes                  270/65536        8640/2097152  ( 0.4%) 
+texinfos                40/16384        2880/1179648  ( 0.2%) 
+texdata                 14/8192          448/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  521/65536       29176/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               97/65536        5432/3670016  ( 0.1%) 
+leaves                 272/65536        8704/2097152  ( 0.4%) 
+leaffaces              582/65536        1164/131072   ( 0.9%) 
+leafbrushes            197/65536         394/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2686/512000      10744/2048000  ( 0.5%) 
+edges                 1423/256000       5692/1024000  ( 0.6%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             11/32768         110/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           180/65536         360/131072   ( 0.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      512196/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        4004/16777216 ( 0.0%) 
+entdata               [variable]        1991/4194304  ( 0.0%) 
+LDR ambient table      272/65536        1088/262144   ( 0.4%) 
+HDR ambient table      272/65536        1088/262144   ( 0.4%) 
+LDR leaf ambient       804/65536       22512/1835008  ( 1.2%) 
+HDR leaf ambient       272/65536        7616/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         426/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       11876/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1252
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (11876 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 54 texinfos to 40
+Reduced 14 texdatas to 14 (314 bytes to 314)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 111 portalclusters
+ 286 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 0 visible clusters (0.00%)
+Total clusters visible: 10079
+Average clusters visible: 90
+Building PAS...
+Average clusters audible: 110
+visdatasize:4004  compressed from 3552
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2105584, max 435
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0028 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 31/65535         372/786420   ( 0.0%) 
+brushsides             198/655350       1584/5242800  ( 0.0%) 
+planes                 220/65536        4400/1310720  ( 0.3%) 
+vertexes               728/65536        8736/786432   ( 1.1%) 
+nodes                  270/65536        8640/2097152  ( 0.4%) 
+texinfos                40/16384        2880/1179648  ( 0.2%) 
+texdata                 14/8192          448/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  521/65536       29176/3670016  ( 0.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces               97/65536        5432/3670016  ( 0.1%) 
+leaves                 272/65536        8704/2097152  ( 0.4%) 
+leaffaces              582/65536        1164/131072   ( 0.9%) 
+leafbrushes            197/65536         394/131072   ( 0.3%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             2686/512000      10744/2048000  ( 0.5%) 
+edges                 1423/256000       5692/1024000  ( 0.6%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             11/32768         110/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           180/65536         360/131072   ( 0.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      512196/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        4004/16777216 ( 0.0%) 
+entdata               [variable]        1990/4194304  ( 0.0%) 
+LDR ambient table      272/65536        1088/262144   ( 0.4%) 
+HDR ambient table      272/65536        1088/262144   ( 0.4%) 
+LDR leaf ambient       811/65536       22708/1835008  ( 1.2%) 
+HDR leaf ambient       272/65536        7616/1835008  ( 0.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         426/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       11876/4194304  ( 0.3%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1252
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (14932 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 74 texinfos to 56
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 146 portalclusters
+ 417 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 7 visible clusters (0.04%)
+Total clusters visible: 16771
+Average clusters visible: 114
+Building PAS...
+Average clusters audible: 145
+visdatasize:6787  compressed from 7008
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2260712, max 444
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0033 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 39/65535         468/786420   ( 0.1%) 
+brushsides             246/655350       1968/5242800  ( 0.0%) 
+planes                 266/65536        5320/1310720  ( 0.4%) 
+vertexes               906/65536       10872/786432   ( 1.4%) 
+nodes                  343/65536       10976/2097152  ( 0.5%) 
+texinfos                56/16384        4032/1179648  ( 0.3%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  616/65536       34496/3670016  ( 0.9%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              127/65536        7112/3670016  ( 0.2%) 
+leaves                 345/65536       11040/2097152  ( 0.5%) 
+leaffaces              698/65536        1396/131072   ( 1.1%) 
+leafbrushes            248/65536         496/131072   ( 0.4%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             3270/512000      13080/2048000  ( 0.6%) 
+edges                 1738/256000       6952/1024000  ( 0.7%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             16/32768         160/327680   ( 0.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           240/65536         480/131072   ( 0.4%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      823836/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]        6787/16777216 ( 0.0%) 
+entdata               [variable]        1990/4194304  ( 0.0%) 
+LDR ambient table      345/65536        1380/262144   ( 0.5%) 
+HDR ambient table      345/65536        1380/262144   ( 0.5%) 
+LDR leaf ambient      1234/65536       34552/1835008  ( 1.9%) 
+HDR leaf ambient       345/65536        9660/1835008  ( 0.5%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       14932/4194304  ( 0.4%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 1526
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (21468 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 113 texinfos to 93
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 198 portalclusters
+ 568 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 55 visible clusters (0.20%)
+Total clusters visible: 27325
+Average clusters visible: 138
+Building PAS...
+Average clusters audible: 197
+visdatasize:11594  compressed from 12672
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2525573, max 544
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0032 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 56/65535         672/786420   ( 0.1%) 
+brushsides             449/655350       3592/5242800  ( 0.1%) 
+planes                 564/65536       11280/1310720  ( 0.9%) 
+vertexes              1241/65536       14892/786432   ( 1.9%) 
+nodes                  458/65536       14656/2097152  ( 0.7%) 
+texinfos                93/16384        6696/1179648  ( 0.6%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  801/65536       44856/3670016  ( 1.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              200/65536       11200/3670016  ( 0.3%) 
+leaves                 460/65536       14720/2097152  ( 0.7%) 
+leaffaces              884/65536        1768/131072   ( 1.3%) 
+leafbrushes            324/65536         648/131072   ( 0.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             4545/512000      18180/2048000  ( 0.9%) 
+edges                 2437/256000       9748/1024000  ( 1.0%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             51/32768         510/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           804/65536        1608/131072   ( 1.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]      910660/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11594/16777216 ( 0.1%) 
+entdata               [variable]        1991/4194304  ( 0.0%) 
+LDR ambient table      460/65536        1840/262144   ( 0.7%) 
+HDR ambient table      460/65536        1840/262144   ( 0.7%) 
+LDR leaf ambient      1732/65536       48496/1835008  ( 2.6%) 
+HDR leaf ambient       460/65536       12880/1835008  ( 0.7%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       21468/4194304  ( 0.5%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2139
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (21580 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 113 texinfos to 92
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 196 portalclusters
+ 578 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 57 visible clusters (0.22%)
+Total clusters visible: 26387
+Average clusters visible: 134
+Building PAS...
+Average clusters audible: 195
+visdatasize:11476  compressed from 12544
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2598389, max 549
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0037 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 56/65535         672/786420   ( 0.1%) 
+brushsides             441/655350       3528/5242800  ( 0.1%) 
+planes                 562/65536       11240/1310720  ( 0.9%) 
+vertexes              1298/65536       15576/786432   ( 2.0%) 
+nodes                  455/65536       14560/2097152  ( 0.7%) 
+texinfos                92/16384        6624/1179648  ( 0.6%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  817/65536       45752/3670016  ( 1.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              195/65536       10920/3670016  ( 0.3%) 
+leaves                 457/65536       14624/2097152  ( 0.7%) 
+leaffaces              887/65536        1774/131072   ( 1.4%) 
+leafbrushes            324/65536         648/131072   ( 0.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             4605/512000      18420/2048000  ( 0.9%) 
+edges                 2461/256000       9844/1024000  ( 1.0%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             61/32768         610/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           819/65536        1638/131072   ( 1.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1125368/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       11476/16777216 ( 0.1%) 
+entdata               [variable]        1991/4194304  ( 0.0%) 
+LDR ambient table      457/65536        1828/262144   ( 0.7%) 
+HDR ambient table      457/65536        1828/262144   ( 0.7%) 
+LDR leaf ambient      1671/65536       46788/1835008  ( 2.5%) 
+HDR leaf ambient       457/65536       12796/1835008  ( 0.7%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       21580/4194304  ( 0.5%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2187
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (21972 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 113 texinfos to 92
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 203 portalclusters
+ 593 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 50 visible clusters (0.17%)
+Total clusters visible: 28835
+Average clusters visible: 142
+Building PAS...
+Average clusters audible: 202
+visdatasize:12286  compressed from 12992
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2685685, max 567
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0034 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 57/65535         684/786420   ( 0.1%) 
+brushsides             448/655350       3584/5242800  ( 0.1%) 
+planes                 570/65536       11400/1310720  ( 0.9%) 
+vertexes              1348/65536       16176/786432   ( 2.1%) 
+nodes                  468/65536       14976/2097152  ( 0.7%) 
+texinfos                92/16384        6624/1179648  ( 0.6%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  850/65536       47600/3670016  ( 1.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              196/65536       10976/3670016  ( 0.3%) 
+leaves                 470/65536       15040/2097152  ( 0.7%) 
+leaffaces              921/65536        1842/131072   ( 1.4%) 
+leafbrushes            336/65536         672/131072   ( 0.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             4763/512000      19052/2048000  ( 0.9%) 
+edges                 2542/256000      10168/1024000  ( 1.0%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips             62/32768         620/327680   ( 0.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices           837/65536        1674/131072   ( 1.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1165444/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       12286/16777216 ( 0.1%) 
+entdata               [variable]        1991/4194304  ( 0.0%) 
+LDR ambient table      470/65536        1880/262144   ( 0.7%) 
+HDR ambient table      470/65536        1880/262144   ( 0.7%) 
+LDR leaf ambient      1765/65536       49420/1835008  ( 2.7%) 
+HDR leaf ambient       470/65536       13160/1835008  ( 0.7%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       21972/4194304  ( 0.5%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2275
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (25484 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 136 texinfos to 114
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 238 portalclusters
+ 689 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 70 visible clusters (0.19%)
+Total clusters visible: 37755
+Average clusters visible: 158
+Building PAS...
+Average clusters audible: 237
+visdatasize:16270  compressed from 15232
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2715605, max 603
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0039 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 66/65535         792/786420   ( 0.1%) 
+brushsides             532/655350       4256/5242800  ( 0.1%) 
+planes                 696/65536       13920/1310720  ( 1.1%) 
+vertexes              1568/65536       18816/786432   ( 2.4%) 
+nodes                  544/65536       17408/2097152  ( 0.8%) 
+texinfos               114/16384        8208/1179648  ( 0.7%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  962/65536       53872/3670016  ( 1.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              237/65536       13272/3670016  ( 0.4%) 
+leaves                 546/65536       17472/2097152  ( 0.8%) 
+leaffaces             1059/65536        2118/131072   ( 1.6%) 
+leafbrushes            402/65536         804/131072   ( 0.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             5555/512000      22220/2048000  ( 1.1%) 
+edges                 2979/256000      11916/1024000  ( 1.2%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            107/32768        1070/327680   ( 0.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1479/65536        2958/131072   ( 2.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1497100/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       16270/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      546/65536        2184/262144   ( 0.8%) 
+HDR ambient table      546/65536        2184/262144   ( 0.8%) 
+LDR leaf ambient      1984/65536       55552/1835008  ( 3.0%) 
+HDR leaf ambient       546/65536       15288/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       25484/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2679
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (25484 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 140 texinfos to 118
+Reduced 17 texdatas to 17 (408 bytes to 408)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 239 portalclusters
+ 685 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 82 visible clusters (0.22%)
+Total clusters visible: 37419
+Average clusters visible: 156
+Building PAS...
+Average clusters audible: 238
+visdatasize:16335  compressed from 15296
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2705217, max 598
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0036 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 66/65535         792/786420   ( 0.1%) 
+brushsides             532/655350       4256/5242800  ( 0.1%) 
+planes                 692/65536       13840/1310720  ( 1.1%) 
+vertexes              1561/65536       18732/786432   ( 2.4%) 
+nodes                  550/65536       17600/2097152  ( 0.8%) 
+texinfos               118/16384        8496/1179648  ( 0.7%) 
+texdata                 17/8192          544/262144   ( 0.2%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                  955/65536       53480/3670016  ( 1.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              230/65536       12880/3670016  ( 0.4%) 
+leaves                 552/65536       17664/2097152  ( 0.8%) 
+leaffaces             1051/65536        2102/131072   ( 1.6%) 
+leafbrushes            415/65536         830/131072   ( 0.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             5488/512000      21952/2048000  ( 1.1%) 
+edges                 2943/256000      11772/1024000  ( 1.1%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            100/32768        1000/327680   ( 0.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1398/65536        2796/131072   ( 2.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1490968/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       16335/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      552/65536        2208/262144   ( 0.8%) 
+HDR ambient table      552/65536        2208/262144   ( 0.8%) 
+LDR leaf ambient      1981/65536       55468/1835008  ( 3.0%) 
+HDR leaf ambient       552/65536       15456/1835008  ( 0.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]        8650/0        ( 0.0%) 
+physics               [variable]       25484/4194304  ( 0.6%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 2654
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (32364 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Error! To use model "models/combinecannon/cironwall.mdl" with prop_static, it must be compiled with $staticprop!
+Error loading studio model STATIC "models/combinecannon/cironwall.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 185 texinfos to 151
+Reduced 24 texdatas to 23 (574 bytes to 536)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 293 portalclusters
+ 879 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 127 visible clusters (0.25%)
+Total clusters visible: 51282
+Average clusters visible: 175
+Building PAS...
+Average clusters audible: 292
+visdatasize:23878  compressed from 23440
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2874102, max 642
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0037 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 80/65535         960/786420   ( 0.1%) 
+brushsides             676/655350       5408/5242800  ( 0.1%) 
+planes                 902/65536       18040/1310720  ( 1.4%) 
+vertexes              1859/65536       22308/786432   ( 2.8%) 
+nodes                  626/65536       20032/2097152  ( 1.0%) 
+texinfos               151/16384       10872/1179648  ( 0.9%) 
+texdata                 23/8192          736/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1099/65536       61544/3670016  ( 1.7%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              303/65536       16968/3670016  ( 0.5%) 
+leaves                 628/65536       20096/2097152  ( 1.0%) 
+leaffaces             1239/65536        2478/131072   ( 1.9%) 
+leafbrushes            441/65536         882/131072   ( 0.7%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             6542/512000      26168/2048000  ( 1.3%) 
+edges                 3522/256000      14088/1024000  ( 1.4%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            112/32768        1120/327680   ( 0.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1674/65536        3348/131072   ( 2.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1515692/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       23878/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      628/65536        2512/262144   ( 1.0%) 
+HDR ambient table      628/65536        2512/262144   ( 1.0%) 
+LDR leaf ambient      2281/65536       63868/1835008  ( 3.5%) 
+HDR leaf ambient       628/65536       17584/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17527/0        ( 0.0%) 
+physics               [variable]       32364/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3116
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+3 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (32364 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Error! To use model "models/combinecannon/cironwall.mdl" with prop_static, it must be compiled with $staticprop!
+Error loading studio model STATIC "models/combinecannon/cironwall.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 185 texinfos to 151
+Reduced 24 texdatas to 23 (574 bytes to 536)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 293 portalclusters
+ 879 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 127 visible clusters (0.25%)
+Total clusters visible: 51282
+Average clusters visible: 175
+Building PAS...
+Average clusters audible: 292
+visdatasize:23878  compressed from 23440
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2874102, max 642
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0039 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (1)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 80/65535         960/786420   ( 0.1%) 
+brushsides             676/655350       5408/5242800  ( 0.1%) 
+planes                 902/65536       18040/1310720  ( 1.4%) 
+vertexes              1859/65536       22308/786432   ( 2.8%) 
+nodes                  626/65536       20032/2097152  ( 1.0%) 
+texinfos               151/16384       10872/1179648  ( 0.9%) 
+texdata                 23/8192          736/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1099/65536       61544/3670016  ( 1.7%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              303/65536       16968/3670016  ( 0.5%) 
+leaves                 628/65536       20096/2097152  ( 1.0%) 
+leaffaces             1239/65536        2478/131072   ( 1.9%) 
+leafbrushes            441/65536         882/131072   ( 0.7%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             6542/512000      26168/2048000  ( 1.3%) 
+edges                 3522/256000      14088/1024000  ( 1.4%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            112/32768        1120/327680   ( 0.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1674/65536        3348/131072   ( 2.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1515692/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       23878/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      628/65536        2512/262144   ( 1.0%) 
+HDR ambient table      628/65536        2512/262144   ( 1.0%) 
+LDR leaf ambient      2281/65536       63868/1835008  ( 3.5%) 
+HDR leaf ambient       628/65536       17584/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17527/0        ( 0.0%) 
+physics               [variable]       32364/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3116
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (32364 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Error! To use model "models/combinecannon/cironwall.mdl" with prop_static, it must be compiled with $staticprop!
+Error loading studio model STATIC "models/combinecannon/cironwall.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 185 texinfos to 151
+Reduced 24 texdatas to 23 (574 bytes to 536)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 293 portalclusters
+ 879 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 127 visible clusters (0.25%)
+Total clusters visible: 51282
+Average clusters visible: 175
+Building PAS...
+Average clusters audible: 292
+visdatasize:23878  compressed from 23440
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2874102, max 642
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0042 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (1)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 80/65535         960/786420   ( 0.1%) 
+brushsides             676/655350       5408/5242800  ( 0.1%) 
+planes                 902/65536       18040/1310720  ( 1.4%) 
+vertexes              1859/65536       22308/786432   ( 2.8%) 
+nodes                  626/65536       20032/2097152  ( 1.0%) 
+texinfos               151/16384       10872/1179648  ( 0.9%) 
+texdata                 23/8192          736/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1099/65536       61544/3670016  ( 1.7%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              303/65536       16968/3670016  ( 0.5%) 
+leaves                 628/65536       20096/2097152  ( 1.0%) 
+leaffaces             1239/65536        2478/131072   ( 1.9%) 
+leafbrushes            441/65536         882/131072   ( 0.7%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             6542/512000      26168/2048000  ( 1.3%) 
+edges                 3522/256000      14088/1024000  ( 1.4%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            112/32768        1120/327680   ( 0.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1674/65536        3348/131072   ( 2.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1515692/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       23878/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      628/65536        2512/262144   ( 1.0%) 
+HDR ambient table      628/65536        2512/262144   ( 1.0%) 
+LDR leaf ambient      2281/65536       63868/1835008  ( 3.5%) 
+HDR leaf ambient       628/65536       17584/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17527/0        ( 0.0%) 
+physics               [variable]       32364/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3116
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+3 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (32756 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 186 texinfos to 151
+Reduced 24 texdatas to 23 (574 bytes to 536)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 288 portalclusters
+ 812 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 118 visible clusters (0.25%)
+Total clusters visible: 47580
+Average clusters visible: 165
+Building PAS...
+Average clusters audible: 287
+visdatasize:22742  compressed from 23040
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2880665, max 649
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0038 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 81/65535         972/786420   ( 0.1%) 
+brushsides             683/655350       5464/5242800  ( 0.1%) 
+planes                 912/65536       18240/1310720  ( 1.4%) 
+vertexes              1881/65536       22572/786432   ( 2.9%) 
+nodes                  634/65536       20288/2097152  ( 1.0%) 
+texinfos               151/16384       10872/1179648  ( 0.9%) 
+texdata                 23/8192          736/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1107/65536       61992/3670016  ( 1.7%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              301/65536       16856/3670016  ( 0.5%) 
+leaves                 636/65536       20352/2097152  ( 1.0%) 
+leaffaces             1246/65536        2492/131072   ( 1.9%) 
+leafbrushes            459/65536         918/131072   ( 0.7%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             6569/512000      26276/2048000  ( 1.3%) 
+edges                 3542/256000      14168/1024000  ( 1.4%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            118/32768        1180/327680   ( 0.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          1743/65536        3486/131072   ( 2.7%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1522432/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       22742/16777216 ( 0.1%) 
+entdata               [variable]        1994/4194304  ( 0.0%) 
+LDR ambient table      636/65536        2544/262144   ( 1.0%) 
+HDR ambient table      636/65536        2544/262144   ( 1.0%) 
+LDR leaf ambient      2192/65536       61376/1835008  ( 3.3%) 
+HDR leaf ambient       636/65536       17808/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17527/0        ( 0.0%) 
+physics               [variable]       32756/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3139
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+error: material NATURE/WATER_SILO_01_BENEATH doesn't have a $bottommaterial
+done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (35287 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 200 texinfos to 158
+Reduced 26 texdatas to 24 (653 bytes to 565)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 306 portalclusters
+ 852 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (2)
+Optimized: 196 visible clusters (0.38%)
+Total clusters visible: 51246
+Average clusters visible: 167
+Building PAS...
+Average clusters audible: 305
+visdatasize:26161  compressed from 24480
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2997297, max 703
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0089 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (4)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 86/65535        1032/786420   ( 0.1%) 
+brushsides             713/655350       5704/5242800  ( 0.1%) 
+planes                 962/65536       19240/1310720  ( 1.5%) 
+vertexes              2040/65536       24480/786432   ( 3.1%) 
+nodes                  690/65536       22080/2097152  ( 1.1%) 
+texinfos               158/16384       11376/1179648  ( 1.0%) 
+texdata                 24/8192          768/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1190/65536       66640/3670016  ( 1.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              315/65536       17640/3670016  ( 0.5%) 
+leaves                 692/65536       22144/2097152  ( 1.1%) 
+leaffaces             1339/65536        2678/131072   ( 2.0%) 
+leafbrushes            542/65536        1084/131072   ( 0.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             7059/512000      28236/2048000  ( 1.4%) 
+edges                 3823/256000      15292/1024000  ( 1.5%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            1/32768          12/393216   ( 0.0%) 
+waterstrips            139/32768        1390/327680   ( 0.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          2022/65536        4044/131072   ( 3.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1553036/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       26161/16777216 ( 0.2%) 
+entdata               [variable]        2096/4194304  ( 0.0%) 
+LDR ambient table      692/65536        2768/262144   ( 1.1%) 
+HDR ambient table      692/65536        2768/262144   ( 1.1%) 
+LDR leaf ambient      2395/65536       67060/1835008  ( 3.7%) 
+HDR leaf ambient       692/65536       19376/1835008  ( 1.1%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17844/0        ( 0.0%) 
+physics               [variable]       35287/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3407
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+7 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (35287 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 201 texinfos to 159
+Reduced 27 texdatas to 25 (675 bytes to 592)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 305 portalclusters
+ 847 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (2)
+Optimized: 196 visible clusters (0.38%)
+Total clusters visible: 51129
+Average clusters visible: 167
+Building PAS...
+Average clusters audible: 304
+visdatasize:26113  compressed from 24400
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 2997556, max 702
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0065 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (4)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 86/65535        1032/786420   ( 0.1%) 
+brushsides             713/655350       5704/5242800  ( 0.1%) 
+planes                 960/65536       19200/1310720  ( 1.5%) 
+vertexes              2035/65536       24420/786432   ( 3.1%) 
+nodes                  690/65536       22080/2097152  ( 1.1%) 
+texinfos               159/16384       11448/1179648  ( 1.0%) 
+texdata                 25/8192          800/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1192/65536       66752/3670016  ( 1.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              316/65536       17696/3670016  ( 0.5%) 
+leaves                 692/65536       22144/2097152  ( 1.1%) 
+leaffaces             1342/65536        2684/131072   ( 2.0%) 
+leafbrushes            543/65536        1086/131072   ( 0.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             7081/512000      28324/2048000  ( 1.4%) 
+edges                 3823/256000      15292/1024000  ( 1.5%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            1/32768          12/393216   ( 0.0%) 
+waterstrips            144/32768        1440/327680   ( 0.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          2091/65536        4182/131072   ( 3.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1552672/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       26113/16777216 ( 0.2%) 
+entdata               [variable]        2096/4194304  ( 0.0%) 
+LDR ambient table      692/65536        2768/262144   ( 1.1%) 
+HDR ambient table      692/65536        2768/262144   ( 1.1%) 
+LDR leaf ambient      2382/65536       66696/1835008  ( 3.6%) 
+HDR leaf ambient       692/65536       19376/1835008  ( 1.1%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17829/0        ( 0.0%) 
+physics               [variable]       35287/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3421
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+7 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (35287 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 201 texinfos to 158
+Reduced 27 texdatas to 25 (685 bytes to 594)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 301 portalclusters
+ 837 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (2)
+Optimized: 196 visible clusters (0.39%)
+Total clusters visible: 50531
+Average clusters visible: 167
+Building PAS...
+Average clusters audible: 300
+visdatasize:25158  compressed from 24080
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 3236813, max 701
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0092 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (4)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 86/65535        1032/786420   ( 0.1%) 
+brushsides             713/655350       5704/5242800  ( 0.1%) 
+planes                 960/65536       19200/1310720  ( 1.5%) 
+vertexes              2031/65536       24372/786432   ( 3.1%) 
+nodes                  681/65536       21792/2097152  ( 1.0%) 
+texinfos               158/16384       11376/1179648  ( 1.0%) 
+texdata                 25/8192          800/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1189/65536       66584/3670016  ( 1.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              315/65536       17640/3670016  ( 0.5%) 
+leaves                 683/65536       21856/2097152  ( 1.0%) 
+leaffaces             1336/65536        2672/131072   ( 2.0%) 
+leafbrushes            533/65536        1066/131072   ( 0.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             7073/512000      28292/2048000  ( 1.4%) 
+edges                 3815/256000      15260/1024000  ( 1.5%) 
+LDR worldlights          4/8192          352/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            1/32768          12/393216   ( 0.0%) 
+waterstrips            166/32768        1660/327680   ( 0.5%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          2328/65536        4656/131072   ( 3.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1600344/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       25158/16777216 ( 0.1%) 
+entdata               [variable]        2096/4194304  ( 0.0%) 
+LDR ambient table      683/65536        2732/262144   ( 1.0%) 
+HDR ambient table      683/65536        2732/262144   ( 1.0%) 
+LDR leaf ambient      2365/65536       66220/1835008  ( 3.6%) 
+HDR leaf ambient       683/65536       19124/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         430/0        ( 0.0%) 
+static prop count        2/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17853/0        ( 0.0%) 
+physics               [variable]       35287/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3423
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+7 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\koeko\OneDrive\Documents\hammer\yooooo.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_borealis01*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+*** Error: Skybox vtf files for skybox/sky_borealis01 weren't compiled with the same size texture and/or same flags!
+Can't load skybox file skybox/sky_borealis01 to build the default cubemap!
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (35287 bytes)
+Error! prop_static using model "models/props_junk/trashdumpster01a.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
+Error loading studio model STATIC "models/props_junk/trashdumpster01a.mdl"!
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 201 texinfos to 158
+Reduced 27 texdatas to 25 (669 bytes to 588)
+Writing C:\Users\koeko\OneDrive\Documents\hammer\yooooo.bsp
+0 seconds elapsed
+
+
+
+24 threads
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+reading c:\users\koeko\onedrive\documents\hammer\yooooo.prt
+ 301 portalclusters
+ 837 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 196 visible clusters (0.39%)
+Total clusters visible: 50531
+Average clusters visible: 167
+Building PAS...
+Average clusters audible: 300
+visdatasize:25158  compressed from 24080
+writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+2 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (0)
+transfers 2994286, max 696
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0083 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (1)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes                 86/65535        1032/786420   ( 0.1%) 
+brushsides             713/655350       5704/5242800  ( 0.1%) 
+planes                 960/65536       19200/1310720  ( 1.5%) 
+vertexes              2021/65536       24252/786432   ( 3.1%) 
+nodes                  681/65536       21792/2097152  ( 1.0%) 
+texinfos               158/16384       11376/1179648  ( 1.0%) 
+texdata                 25/8192          800/262144   ( 0.3%) 
+dispinfos                0/0               0/0        ( 0.0%) 
+disp_verts               0/0               0/0        ( 0.0%) 
+disp_tris                0/0               0/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples           0/0               0/0        ( 0.0%) 
+faces                 1179/65536       66024/3670016  ( 1.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              315/65536       17640/3670016  ( 0.5%) 
+leaves                 683/65536       21856/2097152  ( 1.0%) 
+leaffaces             1326/65536        2652/131072   ( 2.0%) 
+leafbrushes            533/65536        1066/131072   ( 0.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             7013/512000      28052/2048000  ( 1.4%) 
+edges                 3785/256000      15140/1024000  ( 1.5%) 
+LDR worldlights          6/8192          528/720896   ( 0.1%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            1/32768          12/393216   ( 0.0%) 
+waterstrips            142/32768        1420/327680   ( 0.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          2064/65536        4128/131072   ( 3.1%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                 0/8192            0/2883584  ( 0.0%) 
+LDR lightdata         [variable]     1551632/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       25158/16777216 ( 0.1%) 
+entdata               [variable]        2588/4194304  ( 0.1%) 
+LDR ambient table      683/65536        2732/262144   ( 1.0%) 
+HDR ambient table      683/65536        2732/262144   ( 1.0%) 
+LDR leaf ambient      2363/65536       66164/1835008  ( 3.6%) 
+HDR leaf ambient       683/65536       19124/1835008  ( 1.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]         780/0        ( 0.0%) 
+static prop count        5/16384           0/0        ( 0.0%) 
+pakfile               [variable]       17823/0        ( 0.0%) 
+physics               [variable]       35287/4194304  ( 0.8%) 
+physics terrain       [variable]           2/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3383
+Writing c:\users\koeko\onedrive\documents\hammer\yooooo.bsp
+6 seconds elapsed
+
